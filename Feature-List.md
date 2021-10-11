@@ -11,17 +11,13 @@
 
 # 3) Games
 
-* Display all available games
-* Display game descriptions
-* Display game reviews
-* Display game rating
-* Display picture for game
-* Any user can search for a game by name
+* All users can view all games
 
 # 4) Game shelves
 
-* All users can display most popular games on home page
-* A logged in user will display top 5 games of their favorite genres
+* Each new user will get a default has played, is playing, and will play shelf
+* Logged in users can create custom shelves i.e. favorites/not interested
+* Logged in users can delete custom shelves, but not default
 
 # 4) Reviews
 
@@ -36,6 +32,17 @@
 * Logged in users can display shelf for favorites
 * Logged in users can display shelf for wish list
 * Display currently playing game
+
+6) Production
+
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of two features that show off the team's technical abilities
+* Discussion of both challenges faced and the way the team solved them
+* Code snippets to highlight the best code
 
 # Bonus
 ## Navigation
