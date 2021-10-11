@@ -1,53 +1,55 @@
-# Account Creation
+# 1) Account Creation
 
 * Users can sign up, log in, and log out.
+* Users can select their 3 favorite genres.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like reviewing or liking games).
 * Logged in users are directed to their profile page which displays their liked games.
 * Logged out users are directed to a page displaying community favorites.
 
-# User capabilities
+# 2) Hosting on Heroku
 
-* Users can like games
-* Users can leave reviews on games
-* Users can add games to personal likes/wish list
-* Users can display what game they're currently playing
-* Users should NOT be able to add/remove users, games, or reply to other reviews
+# 3) Games
 
-# User profile
+* Display all available games
+* Display game descriptions
+* Display game reviews
+* Display game rating
+* Display picture for game
+* Any user can search for a game by name
 
-* Display current game, wish list, and liked games
+# 4) Game shelves
 
-# Games
+* All users can display most popular games on home page
+* A logged in user will display top 5 games of their favorite genres
 
-* Be able to be searched for by name
-* Be able to list by genre
-* Each game should have its own page containing reviews, short description, picture
-* Display aggregate/average score
+# 4) Reviews
 
-# Home Page
+* Logged in users should be able to leave text reviews as well as rating on 5 star scale
+* Logged in users should be able to edit review
+* All users can see all reviews for every game
+* Each game page will display all reviews and aggregate rating
+* Logged in users should be able to delete reviews
 
-* Display top 3 reviewed games from each genre
+# 5) Read Status
 
+* Logged in users can display shelf for favorites
+* Logged in users can display shelf for wish list
+* Display currently playing game
 
-# Navigation
+# Bonus
+## Navigation
 
 * Search by name
 * Search by genre
 * link to user page
 * logo that is a home button
+* Include dark mode feature
 
-# Footer
+## Footer
 
 * Links to LinkedIn and Github profiles
 
-
-# Potential Bonus features
-
+## Social interactions
 * Follow other users
 * stats/achievements/affiliations etc
-
-
-
-
-
