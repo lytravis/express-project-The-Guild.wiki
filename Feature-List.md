@@ -33,7 +33,7 @@
 * Logged in users can display shelf for wish list
 * Display currently playing game
 
-6) Production
+# 6) Production
 
 * Brief explanation of what the app is and does.
 * How to start development environment
