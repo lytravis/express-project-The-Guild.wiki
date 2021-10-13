@@ -31,11 +31,17 @@
 * As a logged in or logged out user, a user should be able to view the game library
     * When I'm on the "/" page:
         * I want to see the most popular genres and a few games included
-        * When I click on a game, I want to be taken to a page dedicated to that game that will display all the 
-       information associated with that game (name, ratings, reviews, description, genre, image.
+        * When I click on a game, I want to be taken to a page (/games/:gameId?) dedicated to that game that will display all the 
+       information associated with that game (name, ratings, reviews, description, genre, image)
     * When I use the search bar:
-        * I should be able to search for keywords that return a list of games containing those keywords 
-        * If I type in a string that doesn't exist, an error message shows up that says "game not found" ????
+        * I should be able to search for keywords that return a list of games containing those keyword
+          * If the searched string matches a single game name, I want to be redirected to that games landing 
+            page (/games/:gameId)
+          * If the searched string partially matches any game name, I want to be redirected to the results page 
+            (games/results/:searchedTerm?) that shows list of games with matching name to search term
+          * If the searched string does not match any games, I want to be redirected to the results page that 
+            shows a message of "no games found"
+
 
 
 ## Game Shelves
