@@ -29,13 +29,13 @@
 
 ## Games
 * As a logged in or logged out user, a user should be able to view the game library
-    *When I'm on the "/" page:
-      *I want to see the most popular genres and a few games included
-      *When I click on a game, I want to be taken to a page dedicated to that game that will display all the 
+    * When I'm on the "/" page:
+        * I want to see the most popular genres and a few games included
+        * When I click on a game, I want to be taken to a page dedicated to that game that will display all the 
        information associated with that game (name, ratings, reviews, description, genre, image.
-    *When I use the search bar:
-      *I should be able to search for keywords that return a list of games containing those keywords 
-    ->?*If I type in a string that doesn't exist, an error message shows up that says "game not found"
+    * When I use the search bar:
+        * I should be able to search for keywords that return a list of games containing those keywords 
+        * If I type in a string that doesn't exist, an error message shows up that says "game not found" ????
 
 
 *
