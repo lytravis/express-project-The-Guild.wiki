@@ -38,9 +38,8 @@
         * If I type in a string that doesn't exist, an error message shows up that says "game not found" ????
 
 
-*
-    *
-     *
+## Game Shelves
+
 
  
 
