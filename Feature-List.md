@@ -27,7 +27,7 @@
 * Each game page will display all reviews and aggregate rating
 * Logged in users should be able to delete reviews
 
-# 5) Read Status
+# 5) View status
 
 * Logged in users can display shelf for favorites
 * Logged in users can display shelf for wish list
