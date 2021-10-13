@@ -12,6 +12,8 @@
 # 3) Games
 
 * All users can view all games
+** When selecting a game, users will be displayed game description, reviews, rating, picture of game
+* Any user can search for a game by name
 
 # 4) Game shelves
 
