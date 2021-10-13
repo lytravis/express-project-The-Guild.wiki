@@ -22,7 +22,7 @@
   * When I'm on either the /signup or /login pages:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
-Log out
+# Log out
 * As a logged in user, I want to be able to easily log out through the navigation bar
     * I want to be able to log out on any page:
         * After logging out, I want to be redirected to the home 
