@@ -31,8 +31,9 @@
 * As a logged in or logged out user, a user should be able to view the game library
     * When I'm on the "/" page:
         * I want to see the most popular genres and a few games included
-        * When I click on a game, I want to be taken to a page (/games/:gameId?) dedicated to that game that will display all the 
-       information associated with that game (name, ratings, reviews, description, genre, image)
+        * When I click on a game, I want to be taken to a page (/games/:gameId?) dedicated to that game that 
+          will display all the information associated with that game (name, ratings, reviews, description, 
+          genre, image)
     * When I use the search bar:
         * I should be able to search for keywords that return a list of games containing those keyword
           * If the searched string matches a single game name, I want to be redirected to that games landing 
@@ -45,6 +46,14 @@
 
 
 ## Game Shelves
+* As a logged out user, I want to have no access to game shelves
+        * If I try to access any game shelf, I will be redirected to the login page.
+* As a logged in user, I want to have access to my game shelves
+        * I would like to be able to see the 3 default shelves (have played, am playing, will play)
+          * I would like to be able to edit their contents (add game, remove game)
+          * These default shelves would be unable to be deleted. 
+ 
+
 
 
  
