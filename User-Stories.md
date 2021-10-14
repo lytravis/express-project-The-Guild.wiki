@@ -53,8 +53,9 @@
           * I would like to be able to edit their contents (add game, remove game) /users/:id/shelves/:id
           * These default shelves would be unable to be deleted.
 
-
- 
+## Reviews
+* As a logged out user, I can read reviews but not post them /login
+* As a logged in user, I can read and post reviews 
 
 
 
