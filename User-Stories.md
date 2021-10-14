@@ -47,11 +47,13 @@
 
 ## Game Shelves
 * As a logged out user, I want to have no access to game shelves
-        * If I try to access any game shelf, I will be redirected to the login page.
+        * If I try to access any game shelf, I will be redirected to the login page. /login
 * As a logged in user, I want to have access to my game shelves
-        * I would like to be able to see the 3 default shelves (have played, am playing, will play)
-          * I would like to be able to edit their contents (add game, remove game)
-          * These default shelves would be unable to be deleted. 
+        * I would like to be able to see the 3 default shelves (have played, am playing, will play) /users/:id/shelves
+          * I would like to be able to edit their contents (add game, remove game) /users/:id/shelves/:id
+          * These default shelves would be unable to be deleted.
+
+
  
 
 
