@@ -8,5 +8,5 @@ List of Features
 ***
 
 
-# [User Stores](https://github.com/lytravis/express-project-/wiki/User-Stories)
+# [User Stories](https://github.com/lytravis/express-project-/wiki/User-Stories)
 User stories and the acceptance criteria
