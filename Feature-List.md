@@ -20,8 +20,9 @@
 * Each new user will get a default has played, is playing, and will play shelf
 * Logged in users can create custom shelves i.e. favorites/not interested
 * Logged in users can delete custom shelves, but not default
+* Game can only be on one default shelf
 
-# 4) Reviews
+# 5) Reviews
 
 * Logged in users should be able to leave text reviews as well as rating on 5 star scale
 * Logged in users should be able to edit review
@@ -29,13 +30,14 @@
 * Each game page will display all reviews and aggregate rating
 * Logged in users should be able to delete reviews
 
-# 5) View status
+# 6) Play status
 
 * Logged in users can display shelf for favorites
 * Logged in users can display shelf for wish list
 * Display currently playing game
+* Games can be on multiple custom shelves
 
-# 6) Production
+# 7) Production
 
 * Brief explanation of what the app is and does.
 * How to start development environment
