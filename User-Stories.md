@@ -28,6 +28,7 @@
         * After logging out, I want to be redirected to the home 
 
 ## Games
+### Read
 * As a logged in or logged out user, a user should be able to view the game library
     * When I'm on the "/" page:
         * I want to see the most popular genres and a few games included
@@ -42,16 +43,23 @@
             (games/results/:searchedTerm?) that shows list of games with matching name to search term
           * If the searched string does not match any games, I want to be redirected to the results page that 
             shows a message of "no games found"
+### Create/Update/Delete
+* As a logged in or logged out user, I should not be able to add, update, or remove games to the library
 
 
 
 ## Game Shelves
+### Read
 * As a logged out user, I want to have no access to game shelves
         * If I try to access any game shelf, I will be redirected to the login page. /login
 * As a logged in user, I want to have access to my game shelves
         * I would like to be able to see the 3 default shelves (have played, am playing, will play) /users/:id/shelves
-          * I would like to be able to edit their contents (add game, remove game) /users/:id/shelves/:id
-          * These default shelves would be unable to be deleted.
+### Create
+* As a logged in user, I would not be able to create new defaults
+### Update
+* As a logged in user, I would like to be able to edit their contents (add game, remove game) /users/:id/shelves/:id
+### Delete
+* These default shelves would be unable to be deleted.
 
 ## Reviews
 ### Read
@@ -70,7 +78,7 @@
 ### Create
 * As a logged in user, I can create custom shelves /users/:id/shelves/:shelfId
 ### Update
-* As a logged in user, I can update play status and move between shelves 
+* As a logged in user, I can update play status and move games between shelves 
 ### Delete
 * As a logged in user, I can delete games from shelves and delete custom shelves
 
