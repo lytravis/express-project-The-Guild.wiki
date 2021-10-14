@@ -54,8 +54,25 @@
           * These default shelves would be unable to be deleted.
 
 ## Reviews
+### Read
 * As a logged out user, I can read reviews but not post them /login
-* As a logged in user, I can read and post reviews 
+* As a logged in user, I can read reviews /reviews
+### Create
+* As a logged in user, I can post reviews and rate games /games/:gameId/reviews
+### Put/Patch
+* As a logged in user. I can update reviews and ratings /games/:gameId/reviews/:reviewId
+### Delete
+* As a logged in user, I can delete reviews and ratings /games/:gameId/reviews/:reviewId
+
+## Play Status
+### Read
+* As a logged in user, I can view my custom shelves /users/:id/shelves/:shelfId
+### Create
+* As a logged in user, I can create custom shelves /users/:id/shelves/:shelfId
+### Update
+* As a logged in user, I can update play status and move between shelves 
+### Delete
+* As a logged in user, I can delete games from shelves and delete custom shelves
 
 
 
