@@ -13,11 +13,11 @@ This web app uses the following API routes to dynamically update the page to cre
 * DELETE /games/:gameId/reviews/:reviewId
 
 ## Game Shelves + Play Status
-* GET /users/:userId/gameshelves
-* GET /users/:userId/gameshelves/:gameshelfId
-* POST /users/:userId/gameshelves
-* PUT /users/:userId/gameshelves/:gameshelfId
-* DELETE /users/:userId/gameshelves/:gameshelfId
+* GET /users/:userId/shelves
+* GET /users/:userId/shelves/:shelfId
+* POST /users/:userId/shelves
+* PUT /users/:userId/shelves/:shelfId
+* DELETE /users/:userId/shelves/:shelfId
 
 
 
