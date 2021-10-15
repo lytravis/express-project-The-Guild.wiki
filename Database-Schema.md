@@ -11,8 +11,8 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | lastName       | varchar(50)    | not null              |
 | email          | varchar(50)    | not null              |
 | hashedPassword | string.binary | not null              |
-| created_at     | datetime      | not null              |
-| updated_at     | datetime      | not null              |
+| createdAt     | datetime      | not null              |
+| updatedAt     | datetime      | not null              |
 
 # `Games`
 | column name | data type   | details               |
@@ -23,8 +23,8 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | userId      | integer     | not null, foreign key |
 | genreId     | integer     | not null, foreign key |
 | description | text        | not null              |
-| created_at  | datetime    | not null              |
-| updated_at  | datetime    | not null              |
+| createdAt  | datetime    | not null              |
+| updatedAt  | datetime    | not null              |
 * `userId` references `Users` table
 * `genreId` references `Genres` table
 
@@ -35,8 +35,8 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | id          | integer    | not null, primary key |
 | shelfName   | varchar(50) | not null              |
 | userId      | integer    | not null, foreign key |
-| created_at  | datetime   | not null              |
-| updated_at  | datetime   | not null              |
+| createdAt  | datetime   | not null              |
+| updatedAt  | datetime   | not null              |
 * `userId` references `Users` table
 
 # `Games_games_shelves`
@@ -45,8 +45,8 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | id             | integer   | not null, primary key |
 | gameShelvesId | integer   | not null, foreign key |
 | gameId         | integer   | not null, foreign key |
-| created_at     | datetime  | not null              |
-| updated_at     | datetime  | not null              |
+| createdAt     | datetime  | not null              |
+| updatedAt     | datetime  | not null              |
 * `gameShelvesId` references `Game_shelves` table
 * `gameId` references `Games` table
 
@@ -58,8 +58,8 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | gameId      | integer      | not null, foreign key |
 | rating      | numeric(2,1) | not null              |
 | content     | text         | not null              |
-| created_at  | datetime     | not null              |
-| updated_at  | datetime     | not null              |
+| createdAt  | datetime     | not null              |
+| updatedAt  | datetime     | not null              |
 * `userId` references `Users` table
 * `gameId` references `Games` table
 
@@ -68,5 +68,5 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 |-------------|------------|-----------------------|
 | id          | integer    | not null, primary key |
 | name        | varchar(50) | not null              |
-| created_at  | datetime   | not null              |
-| updated_at  | datetime   | not null              |
+| createdAt  | datetime   | not null              |
+| updatedAt  | datetime   | not null              |
