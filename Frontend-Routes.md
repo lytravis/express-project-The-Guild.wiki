@@ -17,7 +17,7 @@ This page displays the signup form
 ## /users/:id
 This page displays the user profile and bookshelves
 * GET /users/:id
-* POST /game_shelves/:id
+* POST /users/:id/game_shelves/:id
 
 ## /game_shelves/:id
 This page displays the contents of a user's specific shelf
