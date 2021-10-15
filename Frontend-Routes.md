@@ -14,35 +14,31 @@ This page displays the signup form
 * GET /signup
 * POST /signup
 
-## /user/:id
+## /users/:id
 This page displays the user profile and bookshelves
-* GET /user/:id
+* GET /users/:id
 
-## /user/:id/shelves
-This page displays the user's shelves
-* GET /user/:id/shelves
-
-## /shelves/:shelfId
+## /game_shelves/:id
 This page displays the contents of a user's specific shelf
-* GET /shelves/:shelfId
-* POST /shelves/:shelfId
-* PUT /shelves/:shelfId
-* DELETE /shelves/:shelfId
+* GET /game_shelves/:id
+* POST /game_shelves/:id
+* PUT /game_shelves/:id
+* DELETE /game_shelves/:id
 
-## /games/:gameId
+## /games/:id
 This page displays information, reviews, and a rating for a game
-* GET /games/:gameId
-* DELETE /games/:gameId
+* GET /games/:id
+* DELETE /games/:id
 
-## /games/:gameId/reviews
+## /games/:id/reviews
 This page displays the reviews for the selected game
-* GET /games/:gameId/reviews
+* GET /games/:id/reviews
 
-## /reviews/:reviewId
+## /reviews/:id
 This page displays a form for adding or deleting reviews
-* GET /reviews/:reviewId
-* POST /reviews/:reviewId
-* UPDATE /reviews/:reviewId
-* DELETE /reviews/:reviewId
+* GET /reviews/:id
+* POST /reviews/:id
+* UPDATE /reviews/:id
+* DELETE /reviews/:id
 
 
