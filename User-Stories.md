@@ -29,31 +29,18 @@
 
 ## Games
 ### Read
-* As a logged in or logged out user, a user should be able to view the game library
+* As a logged in or logged out user, a user should be able to view the game library and search for games
     * When I'm on the "/" page:
         * I want to see the most popular genres and a few games included
-        * When I click on a game, I want to be taken to a page (/games/:gameId?) dedicated to that game that 
+        * When I click on a game, I want to be taken to a page (/games/:id) dedicated to that game that 
           will display all the information associated with that game (name, ratings, reviews, description, 
           genre, image)
     * When I use the search bar:
         * I should be able to search for keywords that return a list of games containing those keyword
-          * If the searched string matches a single game name, I want to be redirected to that games landing 
-            page (/games/:gameId)
-          * If the searched string partially matches any game name, I want to be redirected to the results page 
-            (games/results/:searchedTerm?) that shows list of games with matching name to search term
-          * If the searched string does not match any games, I want to be redirected to the results page that 
-            shows a message of "no games found"
-### Update
-* As a logged in user, I want to be able to add a game to a game shelf from that game's landing page
-    * When I'm on a games landing page (/games/:gameId)
-       * I should see a "add game to shelf" button
-       * When I click that button, a dropdown menu appears showing all my current shelves
-          * I should be able to select a shelf then hit an "add to shelf" button and have that game added to that shelf
-       * If the game is already on that shelf, I should see an error message saying "game already exists on this shelf"
-       * If the game is successfully added to that shelf, I should see a confirmation message saying "game added to shelf!"
-
+          * As I type into the bar, I want to see any games whos titles match the typed in string
+          * If I click on one of those titles, I'm directed to that game's landing page (/games/:id)
 ### Create/Update/Delete
-* No user should be able to add, or remove games to the library
+* No user should be able to add, or remove games from the library
 
 ## Game Shelves
 ### Read
@@ -63,10 +50,12 @@
    * I would like to be able to see the 3 default shelves (have played, am playing, will play) (/users/:id/shelves)
 ### Create
 * As a logged in user, I would not be able to create new shelves
-   * When I'm looking at my shelves (users/:id/shelves) there will be a button that says "create new shelf" that opens a form that asks for a "Shelf Name" and when that form is submitted, redirects you to that newly created shelf's landing page (/users/:id/shelves/:id)
+   * When I'm looking at my shelves (users/:id/shelves) there will be a button that says "create new shelf" 
+          * When I click that button a form that asks for a "Shelf Name" appears, and when that form is submitted, redirects you to that newly created shelf's landing page (/users/:id/shelves/:id)
 ### Update
 * As a logged in user, I would like to be able to change a shelf's name
-   * I would see a an "edit" next to each shelf name that when clicked, 
+   * I would see a an "edit" next to each shelf name that when clicked, the shelf name becomes editable, and a "submit" button appears
+          * When that button is pressed, the name of the shelf is changed to reflect the updated information
 ### Delete
 * As a logged in user, I would like to be able to delete shelves
    * All shelves will have a "delete shelf" button that when clicked, removes that shelf from the database
@@ -80,9 +69,10 @@
 ### Create
 * As a logged in user, I can post reviews and rate games (/games/:id/reviews)
    * When I am at a game's landing page, I can click a button that says "leave a review" and the form pops up with a selectable rating out of 5 and a text input box where I can write my review
+          * When I hit the "submit" button, the review gets posted to the reviews list on that game
 ### Delete
 * As a logged in user, I can delete reviews and ratings (/games/:id/reviews/:id)
-   * When I'm at a review's landing page, I can click a button that says "delete comment" that removes the comment from the database
+   * When I'm at a game's landing page, I can click a button that says "delete comment" that removes the comment from the database
 
 
 ## Shelving Games
@@ -91,9 +81,9 @@
 ### Create
 * As a logged in user, I can add games to a specific shelf from the game's landing page (/games/:id)
    * When I am at a games landing page, I can click a button that says "add game to shelf"
-      * When I click that button, a dropdown list of my current shelves shows up and I can select one of my shelves and click a "submit" button that adds that game to the selected list
+      * When I click that button, a dropdown list of my current shelves shows up and I can select one of my shelves and click a "submit" button that then adds that game to the selected shelf
 ### Delete
-* As a logged in user, I can delete games from shelves and delete custom shelves
+* As a logged in user, I can delete games from shelves
    * When I am at a shelf's landing page, each game on that list will have a button that says "remove game from list" that when clicked, removes the game from the list
 
 
