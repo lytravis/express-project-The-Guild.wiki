@@ -20,8 +20,8 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | id          | integer     | not null, primary key |
 | title       | string(50)  | not null              |
 | image       | string(280) | not null              |
-| userId      | integer     | not null              |
-| genreId     | integer     | not null              |
+| userId      | integer     | not null, foreign key |
+| genreId     | integer     | not null, foreign key |
 | description | text        | not null              |
 | created_at  | datetime    | not null              |
 | updated_at  | datetime    | not null              |
@@ -31,7 +31,7 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 |-------------|------------|-----------------------|
 | id          | integer    | not null, primary key |
 | shelfName   | string(50) | not null              |
-| userId      | integer    | not null              |
+| userId      | integer    | not null, foreign key |
 | created_at  | datetime   | not null              |
 | updated_at  | datetime   | not null              |
 
@@ -39,8 +39,8 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
-| game_shelvesId | integer   | not null              |
-| gameId         | integer   | not null              |
+| game_shelvesId | integer   | not null, foreign key |
+| gameId         | integer   | not null, foreign key |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
 
@@ -48,8 +48,8 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | column name | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
-| userId      | integer      | not null              |
-| gameId      | integer      | not null              |
+| userId      | integer      | not null, foreign key |
+| gameId      | integer      | not null, foreign key |
 | rating      | numeric(2,1) | not null              |
 | content     | text         | not null              |
 | created_at  | datetime     | not null              |
