@@ -58,7 +58,8 @@
 ## Game Shelves
 ### Read
 * As a logged out user, I want to have no access to game shelves
-   * If I try to access any game shelf, I will be redirected to the login page. /login
+   * If I try to access any game shelf, I will be redirected to the login page. (/login)
+
 * As a logged in user, I want to be able to see and click on each of my shelves
    * I would like to be able to see the 3 default shelves (have played, am playing, will play) (/users/:id/shelves)
 ### Create
@@ -66,8 +67,9 @@
    * When I'm looking at my shelves (users/:id/shelves) there will be a button that says "create new shelf" that opens a form that asks for a "Shelf Name" and when that form is submitted, redirects you to that newly created shelf's landing page (/users/:id/shelves/:id)
 
 ### Update
-* As a logged in user, I would like to be able to edit a shelf's contents (remove game) (/users/:id/shelves/:id)
-   * When I'm looking at a shelf's landing page (/users/:id/shelves/:id) I will see a list of games on that shelf and each game will have a button that says "delete" that when clicked, will remove that game from that shelf
+* As a logged in user, I would like to be able to change a shelf's name
+   * I would see a an "edit" next to each shelf name that when clicked, 
+       * 
 ### Delete
 * All shelves will have a "delete shelf" button that when clicked, removes that shelf from the database
   
