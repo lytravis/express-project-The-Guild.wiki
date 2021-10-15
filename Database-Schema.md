@@ -43,11 +43,11 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
-| game_shelvesId | integer   | not null, foreign key |
+| gameShelvesId | integer   | not null, foreign key |
 | gameId         | integer   | not null, foreign key |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
-* `game_shelvesId` references `Game_shelves` table
+* `gameShelvesId` references `Game_shelves` table
 * `gameId` references `Games` table
 
 # `Reviews`
