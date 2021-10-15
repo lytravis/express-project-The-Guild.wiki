@@ -7,9 +7,9 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | column name    | data type     | details               |
 |----------------|---------------|-----------------------|
 | id             | integer       | not null, primary key |
-| firstName      | string(50)    | not null              |
-| lastName       | string(50)    | not null              |
-| email          | string(50)    | not null              |
+| firstName      | varchar(50)    | not null              |
+| lastName       | varchar(50)    | not null              |
+| email          | varchar(50)    | not null              |
 | hashedPassword | string.binary | not null              |
 | created_at     | datetime      | not null              |
 | updated_at     | datetime      | not null              |
@@ -18,8 +18,8 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | column name | data type   | details               |
 |-------------|-------------|-----------------------|
 | id          | integer     | not null, primary key |
-| title       | string(50)  | not null              |
-| image       | string(280) | not null              |
+| title       | varchar(50)  | not null              |
+| image       | varchar(280) | not null              |
 | userId      | integer     | not null, foreign key |
 | genreId     | integer     | not null, foreign key |
 | description | text        | not null              |
@@ -33,7 +33,7 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | column name | data type  | details               |
 |-------------|------------|-----------------------|
 | id          | integer    | not null, primary key |
-| shelfName   | string(50) | not null              |
+| shelfName   | varchar(50) | not null              |
 | userId      | integer    | not null, foreign key |
 | created_at  | datetime   | not null              |
 | updated_at  | datetime   | not null              |
@@ -67,6 +67,6 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | column name | data type  | details               |
 |-------------|------------|-----------------------|
 | id          | integer    | not null, primary key |
-| name        | string(50) | not null              |
+| name        | varchar(50) | not null              |
 | created_at  | datetime   | not null              |
 | updated_at  | datetime   | not null              |
