@@ -37,6 +37,7 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | userId      | integer    | not null, foreign key |
 | created_at  | datetime   | not null              |
 | updated_at  | datetime   | not null              |
+* userId references Users table
 
 # Games_games_shelves
 | column name    | data type | details               |
@@ -46,6 +47,8 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | gameId         | integer   | not null, foreign key |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
+* game_shelvesId references Game_shelves table
+* gameId references Games table
 
 # Reviews
 | column name | data type    | details               |
@@ -57,6 +60,8 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | content     | text         | not null              |
 | created_at  | datetime     | not null              |
 | updated_at  | datetime     | not null              |
+* userId references Users table
+* gameId references Games table
 
 # Genres
 | column name | data type  | details               |
