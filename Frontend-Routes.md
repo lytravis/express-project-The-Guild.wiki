@@ -17,11 +17,11 @@ This page displays the signup form
 ## /users/:id
 This page displays the user profile and bookshelves
 * GET /users/:id
+* POST /game_shelves/:id
 
 ## /game_shelves/:id
 This page displays the contents of a user's specific shelf
 * GET /game_shelves/:id
-* POST /game_shelves/:id
 * DELETE /game_shelves/:id
 
 ## /games/:id
@@ -32,11 +32,11 @@ This page displays information, reviews, and a rating for a game
 ## /games/:id/reviews
 This page displays the reviews for the selected game
 * GET /games/:id/reviews
+* POST /games/:id/reviews
 
 ## /reviews/:id
 This page displays a form for adding or deleting reviews
 * GET /reviews/:id
-* POST /reviews/:id
 * PUT /reviews/:id
 * DELETE /reviews/:id
 
