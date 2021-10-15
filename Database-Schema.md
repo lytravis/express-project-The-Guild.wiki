@@ -29,7 +29,7 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 * `genreId` references `Genres` table
 
 
-# Game_shelves
+# `Game_shelves`
 | column name | data type  | details               |
 |-------------|------------|-----------------------|
 | id          | integer    | not null, primary key |
@@ -37,9 +37,9 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | userId      | integer    | not null, foreign key |
 | created_at  | datetime   | not null              |
 | updated_at  | datetime   | not null              |
-* userId references Users table
+* `userId` references `Users` table
 
-# Games_games_shelves
+# `Games_games_shelves`
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
@@ -47,10 +47,10 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | gameId         | integer   | not null, foreign key |
 | created_at     | datetime  | not null              |
 | updated_at     | datetime  | not null              |
-* game_shelvesId references Game_shelves table
-* gameId references Games table
+* `game_shelvesId` references `Game_shelves` table
+* `gameId` references `Games` table
 
-# Reviews
+# `Reviews`
 | column name | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
@@ -60,10 +60,10 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | content     | text         | not null              |
 | created_at  | datetime     | not null              |
 | updated_at  | datetime     | not null              |
-* userId references Users table
-* gameId references Games table
+* `userId` references `Users` table
+* `gameId` references `Games` table
 
-# Genres
+# `Genres`
 | column name | data type  | details               |
 |-------------|------------|-----------------------|
 | id          | integer    | not null, primary key |
