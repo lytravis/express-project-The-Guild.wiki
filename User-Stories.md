@@ -59,42 +59,43 @@
 ### Read
 * As a logged out user, I want to have no access to game shelves
    * If I try to access any game shelf, I will be redirected to the login page. (/login)
-
 * As a logged in user, I want to be able to see and click on each of my shelves
    * I would like to be able to see the 3 default shelves (have played, am playing, will play) (/users/:id/shelves)
 ### Create
 * As a logged in user, I would not be able to create new shelves
    * When I'm looking at my shelves (users/:id/shelves) there will be a button that says "create new shelf" that opens a form that asks for a "Shelf Name" and when that form is submitted, redirects you to that newly created shelf's landing page (/users/:id/shelves/:id)
-
 ### Update
 * As a logged in user, I would like to be able to change a shelf's name
    * I would see a an "edit" next to each shelf name that when clicked, 
-       * 
 ### Delete
-* All shelves will have a "delete shelf" button that when clicked, removes that shelf from the database
+* As a logged in user, I would like to be able to delete shelves
+   * All shelves will have a "delete shelf" button that when clicked, removes that shelf from the database
   
 
 ## Reviews
 ### Read
-* As a logged out user, I can read reviews but not post them /login
+* As a logged out user, I can read reviews but not post them
+   * When you go to a game's landing page, when I click on the button that says "leave a review" I get rerouted to the login page
 * As a logged in user, I can read reviews (games/:id/reviews)
 ### Create
 * As a logged in user, I can post reviews and rate games (/games/:id/reviews)
-   * 
-### Put/Patch
-* As a logged in user. I can update reviews and ratings (/games/:id/reviews/:id)
+   * When I am at a game's landing page, I can click a button that says "leave a review" and the form pops up with a selectable rating out of 5 and a text input box where I can write my review
 ### Delete
 * As a logged in user, I can delete reviews and ratings (/games/:id/reviews/:id)
+   * When I'm at a review's landing page, I can click a button that says "delete comment" that removes the comment from the database
 
-## Play Status
+
+## Shelving Games
 ### Read
-* As a logged in user, I can view my custom shelves /users/:id/shelves/:shelfId
+* As a logged in user, I can see games on shelves
 ### Create
-* As a logged in user, I can create custom shelves /users/:id/shelves/:shelfId
-### Update
-* As a logged in user, I can update play status and move games between shelves 
+* As a logged in user, I can add games to a specific shelf from the game's landing page (/games/:id)
+   * When I am at a games landing page, I can click a button that says "add game to shelf"
+      * When I click that button, a dropdown list of my current shelves shows up and I can select one of my shelves and click a "submit" button that adds that game to the selected list
 ### Delete
 * As a logged in user, I can delete games from shelves and delete custom shelves
+   * When I am at a shelf's landing page, each game on that list will have a button that says "remove game from list" that when clicked, removes the game from the list
+
 
 
 
