@@ -14,7 +14,7 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | created_at     | datetime      | not null              |
 | updated_at     | datetime      | not null              |
 
-# `Game`
+# `Games`
 | column name | data type   | details               |
 |-------------|-------------|-----------------------|
 | id          | integer     | not null, primary key |
