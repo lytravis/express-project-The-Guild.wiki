@@ -22,7 +22,6 @@ This page displays the user profile and bookshelves
 This page displays the contents of a user's specific shelf
 * GET /game_shelves/:id
 * POST /game_shelves/:id
-* PUT /game_shelves/:id
 * DELETE /game_shelves/:id
 
 ## /games/:id
@@ -38,7 +37,7 @@ This page displays the reviews for the selected game
 This page displays a form for adding or deleting reviews
 * GET /reviews/:id
 * POST /reviews/:id
-* UPDATE /reviews/:id
+* PUT /reviews/:id
 * DELETE /reviews/:id
 
 
