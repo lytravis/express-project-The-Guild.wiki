@@ -1,5 +1,6 @@
 LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 
+![The Guild - Database schema](https://drive.google.com/file/d/134C1GTAkDXEm_97T9x0kTtt1vUclbJGn/view?usp=sharing)
 
 
 # Users
