@@ -43,8 +43,17 @@
             (games/results/:searchedTerm?) that shows list of games with matching name to search term
           * If the searched string does not match any games, I want to be redirected to the results page that 
             shows a message of "no games found"
+### Update
+* As a logged in user, I want to be able to add a game to a game shelf from that game's landing page
+    * When I'm on a games landing page (/games/:gameId)
+       * I should see a "add game to shelf" button
+       * When I click that button, a dropdown menu appears showing all my current shelves
+          * I should be able to select a shelf then hit an "add to shelf" button and have that game added to that shelf
+       * If the game is already on that shelf, I should see an error message saying "game already exists on this shelf"
+       * If the game is successfully added to that shelf, I should see a confirmation message saying "game added to shelf!"
+
 ### Create/Update/Delete
-* No user should be able to add, update, or remove games to the library
+* No user should be able to add, or remove games to the library
 
 ## Game Shelves
 ### Read
@@ -57,20 +66,23 @@
    * When I'm looking at my shelves (users/:id/shelves) there will be a button that says "create new shelf" that opens a form that asks for a "Shelf Name" and when that form is submitted, redirects you to that newly created shelf's landing page (/users/:id/shelves/:id)
 
 ### Update
-* As a logged in user, I would like to be able to edit their contents (add game, remove game) /users/:id/shelves/:id
+* As a logged in user, I would like to be able to edit a shelf's contents (remove game) (/users/:id/shelves/:id)
+   * When I'm looking at a shelf's landing page (/users/:id/shelves/:id) I will see a list of games on that shelf and each game will have a button that says "delete" that when clicked, will remove that game from that shelf
 ### Delete
-* These default shelves would be unable to be deleted.
+* All shelves will have a "delete shelf" button that when clicked, removes that shelf from the database
+  
 
 ## Reviews
 ### Read
 * As a logged out user, I can read reviews but not post them /login
-* As a logged in user, I can read reviews /reviews
+* As a logged in user, I can read reviews (games/:id/reviews)
 ### Create
-* As a logged in user, I can post reviews and rate games /games/:gameId/reviews
+* As a logged in user, I can post reviews and rate games (/games/:id/reviews)
+   * 
 ### Put/Patch
-* As a logged in user. I can update reviews and ratings /games/:gameId/reviews/:reviewId
+* As a logged in user. I can update reviews and ratings (/games/:id/reviews/:id)
 ### Delete
-* As a logged in user, I can delete reviews and ratings /games/:gameId/reviews/:reviewId
+* As a logged in user, I can delete reviews and ratings (/games/:id/reviews/:id)
 
 ## Play Status
 ### Read
