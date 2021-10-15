@@ -25,8 +25,8 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | description | text        | not null              |
 | created_at  | datetime    | not null              |
 | updated_at  | datetime    | not null              |
-* userId references Users table
-* genreId references Genres table
+* **userId** references **Users** table
+* **genreId** references **Genres** table
 
 
 # Game_shelves
