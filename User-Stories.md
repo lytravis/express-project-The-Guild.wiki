@@ -49,7 +49,7 @@
 ## Game Shelves
 ### Read
 * As a logged out user, I want to have no access to game shelves
-        * If I try to access any game shelf, I will be redirected to the login page. /login
+ * If I try to access any game shelf, I will be redirected to the login page. /login
 * As a logged in user, I want to be able to see and click on each of my shelves
         * I would like to be able to see the 3 default shelves (have played, am playing, will play) (/users/:id/shelves)
 ### Create
