@@ -1,53 +1,53 @@
 LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 
-![The Guild - Database schema](https://github.com/lytravis/express-project-The-Guild/blob/9694180dcb1522b11aab5a5d85b3a32787c895f8/the-guild-schema.png)
+![The Guild - Database schema](https://github.com/lytravis/express-project-The-Guild/blob/d4e78d80d0ad46e924a00e8d82a562bcd6151054/the-guild-database-schema.png)
 
 
 # `Users`
 | column name    | data type     | details               |
 |----------------|---------------|-----------------------|
 | id             | integer       | not null, primary key |
-| firstName      | varchar(50)    | not null              |
-| lastName       | varchar(50)    | not null              |
-| email          | varchar(50)    | not null              |
+| firstName      | varchar(50)   | not null              |
+| lastName       | varchar(50)   | not null              |
+| email          | varchar(50)   | not null              |
 | hashedPassword | string.binary | not null              |
-| createdAt     | datetime      | not null              |
-| updatedAt     | datetime      | not null              |
+| createdAt      | datetime      | not null              |
+| updatedAt      | datetime      | not null              |
 
 # `Games`
 | column name | data type   | details               |
 |-------------|-------------|-----------------------|
 | id          | integer     | not null, primary key |
-| title       | varchar(50)  | not null              |
-| image       | varchar(280) | not null              |
+| title       | varchar(50) | not null              |
+| image       | varchar(280)| not null              |
 | userId      | integer     | not null, foreign key |
 | genreId     | integer     | not null, foreign key |
 | description | text        | not null              |
-| createdAt  | datetime    | not null              |
-| updatedAt  | datetime    | not null              |
+| createdAt   | datetime    | not null              |
+| updatedAt   | datetime    | not null              |
 * `userId` references `Users` table
 * `genreId` references `Genres` table
 
 
-# `Game_shelves`
+# `GameShelves`
 | column name | data type  | details               |
 |-------------|------------|-----------------------|
 | id          | integer    | not null, primary key |
-| shelfName   | varchar(50) | not null              |
+| shelfName   | varchar(50 | not null              |
 | userId      | integer    | not null, foreign key |
-| createdAt  | datetime   | not null              |
-| updatedAt  | datetime   | not null              |
+| createdAt   | datetime   | not null              |
+| updatedAt   | datetime   | not null              |
 * `userId` references `Users` table
 
-# `Games_games_shelves`
+# `GamesGamesShelves`
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
-| gameShelvesId | integer   | not null, foreign key |
+| gameShelvesId  | integer   | not null, foreign key |
 | gameId         | integer   | not null, foreign key |
-| createdAt     | datetime  | not null              |
-| updatedAt     | datetime  | not null              |
-* `gameShelvesId` references `Game_shelves` table
+| createdAt      | datetime  | not null              |
+| updatedAt      | datetime  | not null              |
+* `gameShelvesId` references `GameShelves` table
 * `gameId` references `Games` table
 
 # `Reviews`
@@ -58,8 +58,8 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | gameId      | integer      | not null, foreign key |
 | rating      | numeric(2,1) | not null              |
 | content     | text         | not null              |
-| createdAt  | datetime     | not null              |
-| updatedAt  | datetime     | not null              |
+| createdAt   | datetime     | not null              |
+| updatedAt   | datetime     | not null              |
 * `userId` references `Users` table
 * `gameId` references `Games` table
 
@@ -67,6 +67,6 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | column name | data type  | details               |
 |-------------|------------|-----------------------|
 | id          | integer    | not null, primary key |
-| name        | varchar(50) | not null              |
-| createdAt  | datetime   | not null              |
-| updatedAt  | datetime   | not null              |
+| name        | varchar(50)| not null              |
+| createdAt   | datetime   | not null              |
+| updatedAt   | datetime   | not null              |
