@@ -7,17 +7,17 @@ This web app uses the following API routes to dynamically update the page to cre
 * GET /games/:genreId
 
 ## Reviews
-* GET /games/:gameId/reviews
-* POST /games/:gameId/reviews
-* PUT /games/:gameId/reviews/:id
-* DELETE /games/:gameId/reviews/:id
+* GET /games/:id/reviews
+* POST /games/:id/reviews
+* PUT /games/:id/reviews/:id
+* DELETE /games/:id/reviews/:id
 
 ## Game Shelves + Play Status
-* GET /users/:userId/shelves
-* GET /users/:userId/shelves/:game_shelfId
-* POST /users/:userId/shelves
-* PUT /users/:userId/shelves/:game_shelfId
-* DELETE /users/:userId/shelves/:game_shelfId
+* GET /users/:id/shelves
+* GET /users/:id/shelves/:game_shelfId
+* POST /users/:id/shelves
+* PUT /users/:id/shelves/:game_shelfId
+* DELETE /users/:id/shelves/:game_shelfId
 
 
 
