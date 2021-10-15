@@ -49,9 +49,9 @@
 * As a logged in user, I want to be able to see and click on each of my shelves
    * I would like to be able to see the 3 default shelves (have played, am playing, will play) (/users/:id/shelves)
 ### Create
-* As a logged in user, I would not be able to create new shelves
+* As a logged in user, I would be able to create new shelves
    * When I'm looking at my shelves (users/:id/shelves) there will be a button that says "create new shelf" 
-          * When I click that button a form that asks for a "Shelf Name" appears, and when that form is submitted, redirects you to that newly created shelf's landing page (/users/:id/shelves/:id)
+          * When I click that button a form that asks for a "Shelf Name" appears, and when that form is submitted, redirects you to that newly created shelf's landing page (/shelves/:id)
 ### Update
 * As a logged in user, I would like to be able to change a shelf's name
    * I would see a an "edit" next to each shelf name that when clicked, the shelf name becomes editable, and a "submit" button appears
@@ -71,7 +71,7 @@
    * When I am at a game's landing page, I can click a button that says "leave a review" and the form pops up with a selectable rating out of 5 and a text input box where I can write my review
           * When I hit the "submit" button, the review gets posted to the reviews list on that game
 ### Delete
-* As a logged in user, I can delete reviews and ratings (/games/:id/reviews/:id)
+* As a logged in user, I can delete reviews and ratings (/reviews/:id)
    * When I'm at a game's landing page, I can click a button that says "delete comment" that removes the comment from the database
 
 
