@@ -9,7 +9,7 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | id             | integer       | not null, primary key |
 | firstName      | varchar(50)   | not null              |
 | lastName       | varchar(50)   | not null              |
-| email          | varchar(50)   | not null              |
+| email          | varchar(50)   | not null, unique      |
 | hashedPassword | string.binary | not null              |
 | createdAt      | datetime      | not null              |
 | updatedAt      | datetime      | not null              |
