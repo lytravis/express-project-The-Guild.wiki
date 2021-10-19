@@ -35,6 +35,7 @@
         * When I click on a game, I want to be taken to a page (/games/:id) dedicated to that game that 
           will display all the information associated with that game (name, ratings, reviews, description, 
           genre, image)
+        * When I click on a genre name, I'm taken to all of the games in that genre (/genres/:id)
     * When I use the search bar:
         * I should be able to search for keywords that return a list of games containing those keyword
           * As I type into the bar, I want to see any games whos titles match the typed in string
