@@ -34,6 +34,14 @@ This page displays the reviews for the selected game
 * GET /games/:id/reviews
 * POST /games/:id/reviews
 
+## /genres
+This page displays the game genres
+* GET /genres
+
+## /genres/:id
+This page displays the games associated with a specific genre
+* GET /genres/:id
+
 ## /reviews/:id
 This page displays a form for adding or deleting reviews
 * GET /reviews/:id
