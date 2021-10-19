@@ -20,7 +20,6 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | id          | integer     | not null, primary key |
 | title       | varchar(50) | not null, unique      |
 | image       | varchar(280)| not null              |
-| userId      | integer     | not null, foreign key |
 | genreId     | integer     | not null, foreign key |
 | description | text        | not null              |
 | createdAt   | datetime    | not null              |
