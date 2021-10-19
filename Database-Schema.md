@@ -18,7 +18,7 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | column name | data type   | details               |
 |-------------|-------------|-----------------------|
 | id          | integer     | not null, primary key |
-| title       | varchar(50) | not null              |
+| title       | varchar(50) | not null, unique      |
 | image       | varchar(280)| not null              |
 | userId      | integer     | not null, foreign key |
 | genreId     | integer     | not null, foreign key |
