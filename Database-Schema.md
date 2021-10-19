@@ -1,6 +1,6 @@
 LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 
-![The Guild - Database schema](https://github.com/lytravis/express-project-The-Guild/blob/d4e78d80d0ad46e924a00e8d82a562bcd6151054/the-guild-database-schema.png)
+![The Guild - Database schema](https://github.com/lytravis/express-project-The-Guild/blob/b9546ff376f9446bc1496a3bd74477cf2b4c55a0/the-guild-database-schema.png)
 
 
 # `Users`
