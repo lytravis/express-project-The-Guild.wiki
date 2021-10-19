@@ -67,6 +67,6 @@ LINK: https://dbdiagram.io/d/6143c498825b5b0146062085
 | column name | data type  | details               |
 |-------------|------------|-----------------------|
 | id          | integer    | not null, primary key |
-| name        | varchar(50)| not null              |
+| name        | varchar(50)| not null, unqiue      |
 | createdAt   | datetime   | not null              |
 | updatedAt   | datetime   | not null              |
