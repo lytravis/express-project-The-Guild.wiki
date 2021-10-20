@@ -22,6 +22,7 @@ This page displays the user profile and bookshelves
 ## /game_shelves/:id
 This page displays the contents of a user's specific shelf
 * GET /game_shelves/:id
+* POST /game_shelves/:id
 * DELETE /game_shelves/:id
 
 ## /games/:id
